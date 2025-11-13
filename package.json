@@ -1,0 +1,11 @@
+{
+  "name": "turners-tina-repo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:all": "concurrently \"cd server && npm install && npm run dev\" \"cd client && npm install && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
